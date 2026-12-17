@@ -1,0 +1,32 @@
+# Secrets
+.env
+**/.env
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Android / iOS generated local files
+**/local.properties
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+
+# Runtime uploads (may contain user-submitted photos)
+backend/uploads/

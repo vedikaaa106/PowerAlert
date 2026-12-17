@@ -1,0 +1,37 @@
+name: electricity_app
+description: Electricity Failure Reporting System - PowerAlert
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP requests to your Node.js backend
+  http: ^1.1.0
+
+  # Save user token/id locally on the device
+  shared_preferences: ^2.2.2
+
+  # Pick photos from gallery or camera
+  image_picker: ^1.0.7
+
+  # Nice icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Uncomment to add a custom font:
+  # fonts:
+  #   - family: MyFont
+  #     fonts:
+  #       - asset: fonts/MyFont-Regular.ttf
